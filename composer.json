@@ -2,7 +2,7 @@
     "name": "sparkinzy/dcat-marketplace",
     "description": "Dcat扩展市场 (fork adapted for PHP 8.3+)",
     "type": "library",
-    "version": "2.0.4",
+    "version": "2.1.0",
     "keywords": ["dcat-admin", "extension"],
     "homepage": "https://github.com/sparkinzy/dcat-marketplace",
     "license": "MIT",
@@ -13,7 +13,7 @@
         }
     ],
     "require": {
-        "php": "^8.3",
+        "php": "^8.5",
         "dcat/laravel-admin": "~2.0"
     },
     "replace": {
