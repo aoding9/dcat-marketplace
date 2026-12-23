@@ -79,8 +79,8 @@ trait DownloadZipTrait
         return function (
             $retries,
             Request $request,
-            Response $response = null,
-            TransferException $exception = null
+            ?Response $response = null,
+            ?TransferException $exception = null
         ) {
             // Limit the number of retries to 5
             if ($retries >= 5) {
@@ -115,7 +115,7 @@ trait DownloadZipTrait
      */
     public function retryDelay()
     {
-        return function ($numberOfRetries, ResponseInterface $response = null) {
+        return function ($numberOfRetries, ?ResponseInterface $response = null) {
             if (is_null($response) || !$response->hasHeader('Retry-After')) {
                 return RetryMiddleware::exponentialDelay($numberOfRetries);
             }
